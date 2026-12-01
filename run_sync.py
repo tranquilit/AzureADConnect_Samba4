@@ -57,7 +57,7 @@ calculate_deletions_based_on_last_sync = False
 if config.has_option('common', 'calculate_deletions_based_on_last_sync'):
     calculate_deletions_based_on_last_sync = config.getboolean('common', 'calculate_deletions_based_on_last_sync')
 
-if not dry_run:
+if dry_run:
     handlers = [logging.StreamHandler(sys.stdout)]
 elif logfile:
     handlers = [logging.FileHandler(logfile)]
